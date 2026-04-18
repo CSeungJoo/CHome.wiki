@@ -5,3 +5,5 @@
 ## 고민
 - [[고민] DB 선택](https://github.com/CSeungJoo/CHome/wiki/DB-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95-(MySQL-vs-PostgreSQL))
 - [[고민] WebSocket vs SSE](https://github.com/CSeungJoo/CHome/wiki/SSE-vs-WebSocket-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95)
+## 성능개선
+-[[성능개선] Hub 조회 API - Index를 통한 개선]
